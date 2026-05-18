@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Specify / Gemini Agent Documentation
+.specify/
+.gemini/
+specs/
+GEMINI.md
+
