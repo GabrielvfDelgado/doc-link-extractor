@@ -223,3 +223,6 @@ __marimo__/
 specs/
 GEMINI.md
 
+# DocLinkExtractor outputs
+links_extraidos.json
+conteudo_compilado.md
